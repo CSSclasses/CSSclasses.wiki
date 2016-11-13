@@ -1,4 +1,4 @@
-This wiki page is a follow up of a discussion @lukaszklis and @jonicious we had on November's CSSclasses. Feel free to discuss anything we've listed below.
+This wiki page is a follow up of a discussion [@lukaszklis](/lukaszklis) and [@jonicious](/jonicious) we had on November's CSSclasses. Feel free to discuss anything we've listed below.
 
 ## "Organization's" website
 
