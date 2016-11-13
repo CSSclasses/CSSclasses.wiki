@@ -27,3 +27,7 @@ Learning materials are a joint effort of the entire community, thus it would mak
 ## Translations
 
 Would be nice to finally have translations available for the websites, and for the learning materials (we could try out the jekyll-polyglot plugin for Jekyll).
+
+## Branding
+
+We should re-use the already existing branding with small adjustments for the new elements and whatnot.
