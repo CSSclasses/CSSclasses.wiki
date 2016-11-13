@@ -14,6 +14,8 @@ The page should contain the following:
 
 Have one website per city, could use the subdomains (i.e. berlin.cssclass.es, hamburg.cssclass.es, etc.) to have information about the local organisers, list of the upcoming events, and how to contribute to the local edition of workshops.
 
+Simplify the "About" page to mention only the basics, what the event is about, and who's a part of the team organising events in the specific city.
+
 ## "Bootstrap" website
 
 Have a GitHub repository with a "bootstrap"/skeleton website for the cities, which can be forked and easily adjusted via `_config.yml` to quickly set up the site (there is a possibility of an e-mail account with `@cssclass.es` domain).
