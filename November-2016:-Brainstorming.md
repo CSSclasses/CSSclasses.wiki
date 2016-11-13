@@ -35,3 +35,7 @@ Would be nice to finally have translations available for the website and in part
 ## Branding
 
 We’ll re-use the existing branding with small adjustments and additions for the new elements and whatnot.
+
+## Q&A
+
+### How do we handle one-time events, e.g. CSSclasses Scotland?
