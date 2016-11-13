@@ -26,6 +26,8 @@ Extract them to a separate repo, which would use a subdomain (i.e. material.cssc
 
 Learning materials are a joint effort of the entire community, thus it would make sense to have it shared and maintained between different cities.
 
+Having an "Edit on GitHub" button (like React does) could be handy.
+
 ## Translations
 
 Would be nice to finally have translations available for the websites, and for the learning materials (we could try out the jekyll-polyglot plugin for Jekyll).
